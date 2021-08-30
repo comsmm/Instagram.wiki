@@ -6,21 +6,26 @@ En definitiva, Instagram prioriza la creatividad de sus usuarios, que es lo que 
 **Por qué usar Instagram**
 
 instagram en cifras
-Instgram es propiedad de Facebook desde 2012. Las dos redes han estado estrechamente vinculadas desde entonces. Las fotos de Instagram se pueden publicar automáticamente en tu cuenta de Facebook y ahora se pueden crear publicaciones patrocinadas (anuncios) a través del sistema de publicidad de Facebook.
+Instgram es propiedad de Facebook desde 2012. Las dos redes han estado estrechamente vinculadas desde entonces. 
+Las fotos de Instagram se pueden publicar automáticamente en tu cuenta de Facebook y ahora se pueden crear publicaciones patrocinadas (anuncios) a través del sistema de publicidad de Facebook.
 La red social cuenta con más de 500 millones de usuarios activos en todo el mundo, de los cuales unos 10 millones en Francia . La mayoría de sus usuarios son jóvenes de entre 16 y 34 años:
-El 41% de los usuarios de entre 16 y 24 años
-El 35% de sus usuarios tiene entre 25 y 34 años
-Se publican 95 millones de fotos/vídeos al día en todo el mundo
-4.200 millones de likes al día
+* El 41% de los usuarios de entre 16 y 24 años
+* El 35% de sus usuarios tiene entre 25 y 34 años
+* Se publican 95 millones de fotos/vídeos al día en todo el mundo
+* 4.200 millones de likes al día
+
 Así que el objetivo potencial de las marcas son los jóvenes. Además, este grupo de edad tiene más usuarios de Instagram en comparación con Facebook. Su 68% comparte en Instagram con la marca y sólo el 32% en Facebook . Así que no es de extrañar que encontremos que el 85% de las grandes marcas están presentes y activas en esta red .
-¿Cuáles son las ventajas de Instagram?
+
+**¿Cuáles son las ventajas de Instagram?**
+
 Dependiendo de tus objetivos, el uso de las redes sociales de Instagram te beneficiará:
 Redirija a su público a su sitio web
-Aumentar las conversiones en su sitio web (ventas en línea)
-Aumentar el compromiso con su marca (publicar y compartir)
-Aumente el conocimiento de su marca
-Aumenta el número de visualizaciones de tus vídeos
-Aumente el número de instalaciones de su aplicación
+* Aumentar las conversiones en su sitio web (ventas en línea)
+* Aumentar el compromiso con su marca (publicar y compartir)
+* Aumente el conocimiento de su marca
+* Aumenta el número de visualizaciones de tus vídeos
+* Aumente el número de instalaciones de su aplicación
+
 ![](https://c.radikal.ru/c28/2108/e7/c9f25ccb6e94.jpg)
  
 
